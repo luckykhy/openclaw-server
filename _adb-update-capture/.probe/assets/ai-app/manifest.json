@@ -1,0 +1,22 @@
+{
+  "apiKey": "2be86fadd0d8b6a5adb775e5766e1d38789b2722925213bb2878740e3a06d94b",
+  "applicationId": "com.stepx.aiapp.p73445f82b62e",
+  "description": "把灵感投进池子，自己实现，或者交给别人认领。",
+  "entry": "web/index.html",
+  "fullscreen": false,
+  "name": "灵感接力",
+  "network": {
+    "domains": [
+      "https://br-pious-scup-acfdd081.supabase.aidap-global.cn-shanghai.volces.com",
+      "https://ide-pay.stepaos.com"
+    ]
+  },
+  "orientation": "auto",
+  "permissions": [
+    "record",
+    "album",
+    "location"
+  ],
+  "version": "23.0.0",
+  "versionCode": 230000
+}

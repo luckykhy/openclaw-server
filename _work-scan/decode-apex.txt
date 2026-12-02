@@ -1,0 +1,98 @@
+manifest top-level varints: {3: 4096, 4: 1760114788, 5: 267, 12: 9, 14: 1794546567}
+
+manifest field 15 entries: 1
+   {f1:str[111]='..qti_dynamic_partitions.....?..odm..product..stepos_cust..system..system_dlkm..system_ext..vendor..vendor_dlkm' hex=0a167174695f64796e616d69635f706172746974696f6e7310808080fe3f1a036f646d1a0770726f647563741a0b737465706f735f637573741a0673797374656d1a0b73797374656d5f646c6b6d1a0a73797374656d5f6578741a0676656e646f721a0b76656e646f725f646c6b6d, f2:varint=1, f3:varint=0, f4:str[0]='' hex=, f5:varint=3, f7:varint=65536}
+
+manifest ApexInfo entries (field 17): 42
+   {f1:str[16]='com.android.adbd' hex=636f6d2e616e64726f69642e61646264, f2:varint=360499999, f3:varint=1, f4:varint=7479296}
+   {f1:str[22]='com.android.adservices' hex=636f6d2e616e64726f69642e61647365727669636573, f2:varint=360499999, f3:varint=1, f4:varint=16777216}
+   {f1:str[25]='com.android.apex.cts.shim' hex=636f6d2e616e64726f69642e617065782e6374732e7368696d, f2:varint=1}
+   {f1:str[21]='com.android.appsearch' hex=636f6d2e616e64726f69642e617070736561726368, f2:varint=360499999, f3:varint=1, f4:varint=6258688}
+   {f1:str[15]='com.android.art' hex=636f6d2e616e64726f69642e617274, f2:varint=360499999, f3:varint=1, f4:varint=30601216}
+   {f1:str[14]='com.android.bt' hex=636f6d2e616e64726f69642e6274, f2:varint=360499999}
+   {f1:str[25]='com.android.cellbroadcast' hex=636f6d2e616e64726f69642e63656c6c62726f616463617374, f2:varint=360499999, f3:varint=1, f4:varint=9453568}
+   {f1:str[32]='com.android.configinfrastructure' hex=636f6d2e616e64726f69642e636f6e666967696e667261737472756374757265, f2:varint=360499999, f3:varint=1, f4:varint=11624448}
+   {f1:str[21]='com.android.conscrypt' hex=636f6d2e616e64726f69642e636f6e736372797074, f2:varint=360499999, f3:varint=1, f4:varint=5332992}
+   {f1:str[25]='com.android.crashrecovery' hex=636f6d2e616e64726f69642e63726173687265636f76657279, f2:varint=360499999, f3:varint=1, f4:varint=466944}
+   {f1:str[22]='com.android.devicelock' hex=636f6d2e616e64726f69642e6465766963656c6f636b, f2:varint=1}
+   {f1:str[23]='com.android.extservices' hex=636f6d2e616e64726f69642e6578747365727669636573, f2:varint=360499999, f3:varint=1, f4:varint=19460096}
+   {f1:str[25]='com.android.healthfitness' hex=636f6d2e616e64726f69642e6865616c74686669746e657373, f2:varint=360499999}
+   {f1:str[16]='com.android.i18n' hex=636f6d2e616e64726f69642e6931386e, f2:varint=1}
+   {f1:str[17]='com.android.ipsec' hex=636f6d2e616e64726f69642e6970736563, f2:varint=360499999, f3:varint=1, f4:varint=1011712}
+   {f1:str[17]='com.android.media' hex=636f6d2e616e64726f69642e6d65646961, f2:varint=360499999, f3:varint=1, f4:varint=6361088}
+   {f1:str[25]='com.android.media.swcodec' hex=636f6d2e616e64726f69642e6d656469612e7377636f646563, f2:varint=360499999, f3:varint=1, f4:varint=31416320}
+   {f1:str[25]='com.android.mediaprovider' hex=636f6d2e616e64726f69642e6d6564696170726f7669646572, f2:varint=360499999, f3:varint=1, f4:varint=24510464}
+   {f1:str[26]='com.android.neuralnetworks' hex=636f6d2e616e64726f69642e6e657572616c6e6574776f726b73, f2:varint=360499999, f3:varint=1, f4:varint=4677632}
+   {f1:str[23]='com.android.nfcservices' hex=636f6d2e616e64726f69642e6e66637365727669636573, f2:varint=360499999, f3:varint=1, f4:varint=9117696}
+   {f1:str[35]='com.android.ondevicepersonalization' hex=636f6d2e616e64726f69642e6f6e646576696365706572736f6e616c697a6174696f6e, f2:varint=360499999, f3:varint=1, f4:varint=14815232}
+   {f1:str[21]='com.android.os.statsd' hex=636f6d2e616e64726f69642e6f732e737461747364, f2:varint=360499999}
+   {f1:str[22]='com.android.permission' hex=636f6d2e616e64726f69642e7065726d697373696f6e, f2:varint=360499999, f3:varint=1, f4:varint=36118528}
+   {f1:str[21]='com.android.profiling' hex=636f6d2e616e64726f69642e70726f66696c696e67, f2:varint=360499999, f3:varint=1, f4:varint=2064384}
+   {f1:str[18]='com.android.resolv' hex=636f6d2e616e64726f69642e7265736f6c76, f2:varint=360499999, f3:varint=1, f4:varint=4820992}
+   {f1:str[16]='com.android.rkpd' hex=636f6d2e616e64726f69642e726b7064, f2:varint=360499999}
+   {f1:str[19]='com.android.runtime' hex=636f6d2e616e64726f69642e72756e74696d65, f2:varint=1}
+   {f1:str[22]='com.android.scheduling' hex=636f6d2e616e64726f69642e7363686564756c696e67, f2:varint=360499999, f3:varint=1, f4:varint=393216}
+   {f1:str[18]='com.android.sdkext' hex=636f6d2e616e64726f69642e73646b657874, f2:varint=360499999}
+   {f1:str[21]='com.android.tethering' hex=636f6d2e616e64726f69642e746574686572696e67, f2:varint=360499999, f3:varint=1, f4:varint=21311488}
+   {f1:str[18]='com.android.tzdata' hex=636f6d2e616e64726f69642e747a64617461, f2:varint=360499999}
+   {f1:str[23]='com.android.uprobestats' hex=636f6d2e616e64726f69642e7570726f62657374617473, f2:varint=360499999, f3:varint=1, f4:varint=1855488}
+   {f1:str[15]='com.android.uwb' hex=636f6d2e616e64726f69642e757762, f2:varint=360499999, f3:varint=1, f4:varint=6598656}
+   {f1:str[16]='com.android.virt' hex=636f6d2e616e64726f69642e76697274, f2:varint=3}
+   {f1:str[16]='com.android.wifi' hex=636f6d2e616e64726f69642e77696669, f2:varint=360499999, f3:varint=1, f4:varint=9986048}
+   {f1:str[20]='com.stepos.framework' hex=636f6d2e737465706f732e6672616d65776f726b, f2:varint=1}
+   {f1:str[18]='com.android.compos' hex=636f6d2e616e64726f69642e636f6d706f73, f2:varint=3}
+   {f1:str[20]='com.android.vndk.v31' hex=636f6d2e616e64726f69642e766e646b2e763331, f2:varint=1}
+   {f1:str[20]='com.android.vndk.v32' hex=636f6d2e616e64726f69642e766e646b2e763332, f2:varint=1}
+   {f1:str[20]='com.android.vndk.v33' hex=636f6d2e616e64726f69642e766e646b2e763333, f2:varint=1}
+   {f1:str[20]='com.android.vndk.v34' hex=636f6d2e616e64726f69642e766e646b2e763334, f2:varint=1}
+   {f1:str[24]='com.android.hardware.cas' hex=636f6d2e616e64726f69642e68617264776172652e636173, f2:varint=1}
+
+apex_info.pb: 1617 bytes
+apex_info.pb entries: 42
+   {f1:str[16]='com.android.adbd' hex=636f6d2e616e64726f69642e61646264, f2:varint=360499999, f3:varint=1, f4:varint=7479296, f5:varint=360499999}
+   {f1:str[22]='com.android.adservices' hex=636f6d2e616e64726f69642e61647365727669636573, f2:varint=360499999, f3:varint=1, f4:varint=16777216, f5:varint=360499999}
+   {f1:str[25]='com.android.apex.cts.shim' hex=636f6d2e616e64726f69642e617065782e6374732e7368696d, f2:varint=1, f5:varint=1}
+   {f1:str[21]='com.android.appsearch' hex=636f6d2e616e64726f69642e617070736561726368, f2:varint=360499999, f3:varint=1, f4:varint=6258688, f5:varint=360499999}
+   {f1:str[15]='com.android.art' hex=636f6d2e616e64726f69642e617274, f2:varint=360499999, f3:varint=1, f4:varint=30601216, f5:varint=360499999}
+   {f1:str[14]='com.android.bt' hex=636f6d2e616e64726f69642e6274, f2:varint=360499999, f5:varint=360499999}
+   {f1:str[25]='com.android.cellbroadcast' hex=636f6d2e616e64726f69642e63656c6c62726f616463617374, f2:varint=360499999, f3:varint=1, f4:varint=9453568, f5:varint=360499999}
+   {f1:str[32]='com.android.configinfrastructure' hex=636f6d2e616e64726f69642e636f6e666967696e667261737472756374757265, f2:varint=360499999, f3:varint=1, f4:varint=11624448, f5:varint=360499999}
+   {f1:str[21]='com.android.conscrypt' hex=636f6d2e616e64726f69642e636f6e736372797074, f2:varint=360499999, f3:varint=1, f4:varint=5332992, f5:varint=360499999}
+   {f1:str[25]='com.android.crashrecovery' hex=636f6d2e616e64726f69642e63726173687265636f76657279, f2:varint=360499999, f3:varint=1, f4:varint=466944, f5:varint=360499999}
+   {f1:str[22]='com.android.devicelock' hex=636f6d2e616e64726f69642e6465766963656c6f636b, f2:varint=1, f5:varint=1}
+   {f1:str[23]='com.android.extservices' hex=636f6d2e616e64726f69642e6578747365727669636573, f2:varint=360499999, f3:varint=1, f4:varint=19460096, f5:varint=360499999}
+   {f1:str[25]='com.android.healthfitness' hex=636f6d2e616e64726f69642e6865616c74686669746e657373, f2:varint=360499999, f5:varint=360499999}
+   {f1:str[16]='com.android.i18n' hex=636f6d2e616e64726f69642e6931386e, f2:varint=1, f5:varint=1}
+   {f1:str[17]='com.android.ipsec' hex=636f6d2e616e64726f69642e6970736563, f2:varint=360499999, f3:varint=1, f4:varint=1011712, f5:varint=360499999}
+   {f1:str[17]='com.android.media' hex=636f6d2e616e64726f69642e6d65646961, f2:varint=360499999, f3:varint=1, f4:varint=6361088, f5:varint=360499999}
+   {f1:str[25]='com.android.media.swcodec' hex=636f6d2e616e64726f69642e6d656469612e7377636f646563, f2:varint=360499999, f3:varint=1, f4:varint=31416320, f5:varint=360499999}
+   {f1:str[25]='com.android.mediaprovider' hex=636f6d2e616e64726f69642e6d6564696170726f7669646572, f2:varint=360499999, f3:varint=1, f4:varint=24510464, f5:varint=360499999}
+   {f1:str[26]='com.android.neuralnetworks' hex=636f6d2e616e64726f69642e6e657572616c6e6574776f726b73, f2:varint=360499999, f3:varint=1, f4:varint=4677632, f5:varint=360499999}
+   {f1:str[23]='com.android.nfcservices' hex=636f6d2e616e64726f69642e6e66637365727669636573, f2:varint=360499999, f3:varint=1, f4:varint=9117696, f5:varint=360499999}
+   {f1:str[35]='com.android.ondevicepersonalization' hex=636f6d2e616e64726f69642e6f6e646576696365706572736f6e616c697a6174696f6e, f2:varint=360499999, f3:varint=1, f4:varint=14815232, f5:varint=360499999}
+   {f1:str[21]='com.android.os.statsd' hex=636f6d2e616e64726f69642e6f732e737461747364, f2:varint=360499999, f5:varint=360499999}
+   {f1:str[22]='com.android.permission' hex=636f6d2e616e64726f69642e7065726d697373696f6e, f2:varint=360499999, f3:varint=1, f4:varint=36118528, f5:varint=360499999}
+   {f1:str[21]='com.android.profiling' hex=636f6d2e616e64726f69642e70726f66696c696e67, f2:varint=360499999, f3:varint=1, f4:varint=2064384, f5:varint=360499999}
+   {f1:str[18]='com.android.resolv' hex=636f6d2e616e64726f69642e7265736f6c76, f2:varint=360499999, f3:varint=1, f4:varint=4820992, f5:varint=360499999}
+   {f1:str[16]='com.android.rkpd' hex=636f6d2e616e64726f69642e726b7064, f2:varint=360499999, f5:varint=360499999}
+   {f1:str[19]='com.android.runtime' hex=636f6d2e616e64726f69642e72756e74696d65, f2:varint=1, f5:varint=1}
+   {f1:str[22]='com.android.scheduling' hex=636f6d2e616e64726f69642e7363686564756c696e67, f2:varint=360499999, f3:varint=1, f4:varint=393216, f5:varint=360499999}
+   {f1:str[18]='com.android.sdkext' hex=636f6d2e616e64726f69642e73646b657874, f2:varint=360499999, f5:varint=360499999}
+   {f1:str[21]='com.android.tethering' hex=636f6d2e616e64726f69642e746574686572696e67, f2:varint=360499999, f3:varint=1, f4:varint=21311488, f5:varint=360499999}
+   {f1:str[18]='com.android.tzdata' hex=636f6d2e616e64726f69642e747a64617461, f2:varint=360499999, f5:varint=360499999}
+   {f1:str[23]='com.android.uprobestats' hex=636f6d2e616e64726f69642e7570726f62657374617473, f2:varint=360499999, f3:varint=1, f4:varint=1855488, f5:varint=360499999}
+   {f1:str[15]='com.android.uwb' hex=636f6d2e616e64726f69642e757762, f2:varint=360499999, f3:varint=1, f4:varint=6598656, f5:varint=360499999}
+   {f1:str[16]='com.android.virt' hex=636f6d2e616e64726f69642e76697274, f2:varint=3, f5:varint=3}
+   {f1:str[16]='com.android.wifi' hex=636f6d2e616e64726f69642e77696669, f2:varint=360499999, f3:varint=1, f4:varint=9986048, f5:varint=360499999}
+   {f1:str[20]='com.stepos.framework' hex=636f6d2e737465706f732e6672616d65776f726b, f2:varint=1, f5:varint=1}
+   {f1:str[18]='com.android.compos' hex=636f6d2e616e64726f69642e636f6d706f73, f2:varint=3, f5:varint=3}
+   {f1:str[20]='com.android.vndk.v31' hex=636f6d2e616e64726f69642e766e646b2e763331, f2:varint=1, f5:varint=1}
+   {f1:str[20]='com.android.vndk.v32' hex=636f6d2e616e64726f69642e766e646b2e763332, f2:varint=1, f5:varint=1}
+   {f1:str[20]='com.android.vndk.v33' hex=636f6d2e616e64726f69642e766e646b2e763333, f2:varint=1, f5:varint=1}
+   {f1:str[20]='com.android.vndk.v34' hex=636f6d2e616e64726f69642e766e646b2e763334, f2:varint=1, f5:varint=1}
+   {f1:str[24]='com.android.hardware.cas' hex=636f6d2e616e64726f69642e68617264776172652e636173, f2:varint=1, f5:varint=1}
+
+=== DIFF ===
+manifest count=42  apex_info.pb count=42
+in manifest but NOT in apex_info.pb: []
+in apex_info.pb but NOT in manifest: []

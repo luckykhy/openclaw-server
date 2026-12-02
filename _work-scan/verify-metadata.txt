@@ -1,0 +1,44 @@
+metadata.pb size = 2484
+field 1 varint = 1
+field 4 bytes len=226 : <binary 226 bytes>
+field 4 bytes len=205 : <binary 205 bytes>
+field 5 bytes len=981 : <binary 981 bytes>
+field 6 bytes len=1058 : <binary 1058 bytes>
+
+-- nested in field 4 --
+   f1 bytes len=18 : "ota-property-files"
+   f2 bytes len=203 : "payload_metadata.bin:6185:577173,payload.bin:6185:1760692228,payload_properties.txt:1760698471:156,apex_info.pb:3545:1617,care_map.pb:5209:929,metadata:69:876,metadata.pb:1013:2484                       "
+
+-- nested in field 4 --
+   f1 bytes len=28 : "ota-streaming-property-files"
+   f2 bytes len=172 : "payload.bin:6185:1760692228,payload_properties.txt:1760698471:156,apex_info.pb:3545:1617,care_map.pb:5209:929,metadata:69:876,metadata.pb:1013:2484                         "
+
+-- nested in field 5 --
+   f1 bytes len=7 : "pandora"
+   f2 bytes len=77 : "StepX/pandora/pandora:16/BQ2A.260122.002-BP2A.250705.008/12:user/release-keys"
+   f3 bytes len=2 : "12"
+   f7 bytes len=111 : <binary 111 bytes>
+   f7 bytes len=105 : <binary 105 bytes>
+   f7 bytes len=107 : <binary 107 bytes>
+   f7 bytes len=106 : <binary 106 bytes>
+   f7 bytes len=113 : <binary 113 bytes>
+   f7 bytes len=110 : <binary 110 bytes>
+   f7 bytes len=108 : <binary 108 bytes>
+   f7 bytes len=113 : <binary 113 bytes>
+
+-- nested in field 6 --
+   f1 bytes len=7 : "pandora"
+   f2 bytes len=77 : "StepX/pandora/pandora:16/BQ2A.260122.002-BP2A.250705.008/21:user/release-keys"
+   f3 bytes len=2 : "21"
+   f4 varint = 1794546567
+   f5 bytes len=2 : "36"
+   f6 bytes len=10 : "2025-12-05"
+   f7 bytes len=111 : <binary 111 bytes>
+   f7 bytes len=105 : <binary 105 bytes>
+   f7 bytes len=107 : <binary 107 bytes>
+   f7 bytes len=106 : <binary 106 bytes>
+   f7 bytes len=113 : <binary 113 bytes>
+   f7 bytes len=110 : <binary 110 bytes>
+   f7 bytes len=108 : <binary 108 bytes>
+   f7 bytes len=113 : <binary 113 bytes>
+   f8 bytes len=53 : "Step AOS 1.0.1.0.26001_stable_user_20261113_125600_mp"

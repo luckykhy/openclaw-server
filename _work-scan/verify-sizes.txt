@@ -1,0 +1,67 @@
+DYNAMIC GROUP field15: name=
+qti_dynamic_partitionsþ?odmproductstepos_custsystemsystem_dlkm
+system_extvendorvendor_dlkm  size=1 (0.00 GiB)
+   members(1)=[]
+   other fields: f1, f2=1, f3=0, f4, f5=3, f7=65536
+  boot               new_size=   100663296  old_size=   100663296
+  dtbo               new_size=    36700160  old_size=    36700160
+  init_boot          new_size=     8388608  old_size=     8388608
+  odm                new_size=   290349056  old_size=   290349056
+  product            new_size=  1804042240  old_size=  1533911040
+  pvmfw              new_size=     1048576  old_size=     1048576
+  recovery           new_size=   104857600  old_size=   104857600
+  stepos_cust        new_size=       57344  old_size=       57344
+  system             new_size=  3855069184  old_size=  3883835392
+  system_dlkm        new_size=    52027392  old_size=    52023296
+  system_ext         new_size=   678989824  old_size=   670740480
+  vbmeta             new_size=        8192  old_size=        8192
+  vbmeta_system      new_size=        4096  old_size=        4096
+  vendor             new_size=  1140490240  old_size=  1140428800
+  vendor_boot        new_size=   100663296  old_size=   100663296
+  vendor_dlkm        new_size=    29564928  old_size=    29552640
+  abl                new_size=      249856  old_size=      245760
+  aop                new_size=      364544  old_size=      360448
+  aop_config         new_size=       28672  old_size=       24576
+  bluetooth          new_size=    16777216  old_size=    16777216
+  cpucp              new_size=      454656  old_size=      450560
+  cpucp_dtb          new_size=       16384  old_size=       12288
+  dcp                new_size=     8388608  old_size=     8388608
+  devcfg             new_size=       57344  old_size=       53248
+  dsp                new_size=    77594624  old_size=    77594624
+  erf                new_size=     3166208  old_size=     3166208
+  featenabler        new_size=      106496  old_size=      102400
+  hyp                new_size=     1646592  old_size=     1642496
+  hyp_ac_config      new_size=       77824  old_size=       73728
+  imagefv            new_size=     2039808  old_size=     2035712
+  keymaster          new_size=     3162112  old_size=     3158016
+  modem              new_size=   367001600  old_size=   367001600
+  multiimgoem        new_size=       12288  old_size=        8192
+  multiimgqti        new_size=       12288  old_size=        8192
+  pdp                new_size=      376832  old_size=      372736
+  pdp_cdb            new_size=       16384  old_size=       12288
+  qtvm_dtbo          new_size=     5242880  old_size=     5242880
+  qupfw              new_size=       65536  old_size=       61440
+  secretkeeper       new_size=     1056768  old_size=     1052672
+  shrm               new_size=      184320  old_size=      180224
+  soccp              new_size=     8388608  old_size=     8388608
+  soccp_dcd          new_size=       20480  old_size=       16384
+  soccp_debug        new_size=       73728  old_size=       69632
+  spuservice         new_size=       94208  old_size=       90112
+  tme_config         new_size=       45056  old_size=       40960
+  tme_fw             new_size=      208896  old_size=      204800
+  tme_seq_patch      new_size=        8192  old_size=        4096
+  tz                 new_size=     4165632  old_size=     4161536
+  tz_ac_config       new_size=       61440  old_size=       57344
+  tz_qti_config      new_size=      122880  old_size=      118784
+  uefi               new_size=     2793472  old_size=     2789376
+  uefisecapp         new_size=      208896  old_size=      204800
+  vm-bootsys         new_size=   561999872  old_size=   561999872
+  xbl                new_size=     1163264  old_size=     1159168
+  xbl_ac_config      new_size=       45056  old_size=       40960
+  xbl_config         new_size=      376832  old_size=      372736
+  xbl_ramdump        new_size=      880640  old_size=      876544
+
+partitions=57
+sum(new_partition_info.size) = 9271681024  (8.63 GiB)
+sum(old_partition_info.size) = 9021853696  (8.40 GiB)
+manifest field 4 varint        = 1760114788

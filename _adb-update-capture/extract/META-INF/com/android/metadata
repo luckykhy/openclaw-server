@@ -1,0 +1,14 @@
+ota-property-files=payload_metadata.bin:6185:577173,payload.bin:6185:1760692228,payload_properties.txt:1760698471:156,apex_info.pb:3545:1617,care_map.pb:5209:929,metadata:69:876,metadata.pb:1013:2484                       
+ota-required-cache=0
+ota-streaming-property-files=payload.bin:6185:1760692228,payload_properties.txt:1760698471:156,apex_info.pb:3545:1617,care_map.pb:5209:929,metadata:69:876,metadata.pb:1013:2484                         
+ota-type=AB
+post-aios-version=Step AOS 1.0.1.0.26001_stable_user_20261113_125600_mp
+post-build=StepX/pandora/pandora:16/BQ2A.260122.002-BP2A.250705.008/21:user/release-keys
+post-build-incremental=21
+post-sdk-level=36
+post-security-patch-level=2025-12-05
+post-timestamp=1794546567
+pre-aios-version=
+pre-build=StepX/pandora/pandora:16/BQ2A.260122.002-BP2A.250705.008/12:user/release-keys
+pre-build-incremental=12
+pre-device=pandora

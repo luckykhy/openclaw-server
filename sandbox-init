@@ -1,0 +1,186 @@
+if [ "${HAS_OPENCLAW:-1}" = "1" ]; then
+step_start "seed clawhub token (config-init)"
+# OPENCLAW_INSTALL_PLACEHOLDER=1 让 config-init 只做纯配置写入（env.vars 里写 ClawHub URL+token、
+# agents.list/main、heartbeat、tools.deny、update 开关），跳过三段只有 VM 里 openclaw 网关才用的副作用：
+#   - `openclaw devices list` + device-auth/paired/pending 的 operator scopes 补丁
+#   - models.providers.*.auth = api-key（已由上面 "configure openclaw model" 步骤写入）
+#   - 末尾的 `openclaw config validate`
+# 这三段各要起一次 openclaw CLI，实测占该步骤 5s 里的大部分。
+if [ -n "${STEPOS_CLAW_SKILL_CLI_TOKEN:-}" ]; then
+  if ! OPENCLAW_INSTALL_PLACEHOLDER=1 run_local openclaw-config-init openclaw-config-init; then
+    log "config-init 失败（best-effort 跳过）"
+  fi
+else
+  log "STEPOS_CLAW_SKILL_CLI_TOKEN 未注入，跳过 config-init（stepclaw 将无 ClawHub token）"
+fi
+step_done "seed clawhub token (config-init)"
+else
+  log "跳过 config-init（镜像内没有 openclaw；ClawHub 凭据已由进程 env 提供）"
+fi
+
+# 注意：这一步**不能**跟着 openclaw 一起跳过。stepclaw 用 openclaw.json 的 agents.list
+# 把 `--agent task-bot` 映射到 workspace-task；跳过它会让预装 skill 落到 main 的
+# workspace/skills 下（2026-10-22 验证时踩到过）。这里只写 JSON 文件，不需要 openclaw 二进制。
+step_start "write openclaw.json (task-bot workspace + clawhub creds)"
+if command -v node >/dev/null 2>&1; then
+  OPENCLAW_STATE="${HOME:-/root}/.openclaw" \
+  CONFIG_PATH="$OPENCLAW_CONFIG" \
+  node <<'NODE_EOF'
+const fs = require("fs");
+const path = require("path");
+const cfgPath = process.env.CONFIG_PATH || path.join(process.env.OPENCLAW_STATE || "/root/.openclaw", "openclaw.json");
+const state = process.env.OPENCLAW_STATE || path.dirname(cfgPath);
+const taskWorkspace = path.join(state, "workspace-task");
+let cfg = {};
+try {
+  cfg = JSON.parse(fs.readFileSync(cfgPath, "utf8"));
+} catch {
+  cfg = {};
+}
+cfg.agents = cfg.agents || {};
+const list = Array.isArray(cfg.agents.list) ? cfg.agents.list : [];
+let taskBot = list.find((a) => a && a.id === "task-bot");
+if (!taskBot) {
+  taskBot = { id: "task-bot" };
+  list.push(taskBot);
+}
+if (!taskBot.workspace) {
+  taskBot.workspace = taskWorkspace;
+}
+cfg.agents.list = list;
+
+// ClawHub 凭据：botenvd 读不到本脚本的 export，只能从这里读 openclaw.json 的 env.vars。
+const hubURL = (process.env.CLAWHUB_URL || "").trim();
+const hubToken = (process.env.CLAWHUB_TOKEN || "").trim();
+if (hubURL || hubToken) {
+  cfg.env = cfg.env || {};
+  cfg.env.vars = cfg.env.vars || {};
+  if (hubURL) {
+    cfg.env.vars.CLAWHUB_URL = hubURL;
+    cfg.env.vars.OPENCLAW_CLAWHUB_URL = hubURL;
+  }
+  if (hubToken) {
+    cfg.env.vars.CLAWHUB_TOKEN = hubToken;
+    cfg.env.vars.OPENCLAW_CLAWHUB_TOKEN = hubToken;
+  }
+}
+
+fs.mkdirSync(path.dirname(cfgPath), { recursive: true });
+fs.writeFileSync(cfgPath, JSON.stringify(cfg, null, 2) + "\n");
+console.log("task-bot workspace -> " + taskBot.workspace);
+console.log("clawhub -> " + (hubURL || "(unset)") + ", token " + (hubToken ? "set" : "(unset)"));
+NODE_EOF
+else
+  log "node 不可用，跳过 openclaw.json 写入（task-bot workspace + ClawHub 凭据）"
+fi
+step_done "write openclaw.json (task-bot workspace + clawhub creds)"
+
+# --- 预装 task-bot skills（取代已下线的 skillhub installer）---
+# 旧步骤每次 init 都从 TOS 重下 skillhub-cli（镜像里已 bake 过一份），装完只跑一次
+# --version 体检就再没用过 —— 真正装 skill 的是 stepclaw，即 botenvd 的 multi-call
+# 入口，镜像自带、无需下载。必须排在 config-init 之后：stepclaw 从 openclaw.json 的
+# env.vars 读 ClawHub URL/token，token 缺失会 401。
+# 镜像已 bake 的安装器判定：snapshot 状态文件 + 目标目录都在（非空）→ 视为就绪。
+# 用于"只校验版本、不 fetch"：镜像重建时 skills 与 snapshot 会一起更新，claim 期无需联网对齐。
+baked_installer_ready() {
+  local id="$1" dir="$2"
+  local snap="${HOME:-/root}/.openclaw-assets-install-state/${id}.json"
+  [ -f "$snap" ] && [ -d "$dir" ] && [ -n "$(ls -A "$dir" 2>/dev/null)" ]
+}
+
+TASK_SKILLS_DIR="${SANDBOX_TASK_SKILLS_DIR:-${HOME:-/root}/.openclaw/workspace-task/skills}"
+WORKSPACE_SKILLS_DIR="${OPENCLAW_WORKSPACE_SKILLS_DIR:-${HOME:-/root}/.openclaw/workspace/skills}"
+PREINSTALL_SKILLS="mt-paotui mx-finance"
+# 已从 ClawHub 下架（skill-vetter 现在直接 404）或改名的 skill：不再尝试安装，
+# 只按名清理残留。早期版本还会把预装 skill 复制进 main agent 的 workspace，一并清掉。
+RETIRED_SKILLS="skill-vetter MT-Paotui-For-Client meituan-coupon-stepfun eastmoney-fin-search"
+
+step_start "preinstall task-bot skills (stepclaw)"
+if command -v stepclaw >/dev/null 2>&1; then
+  if [ "$WORKSPACE_SKILLS_DIR" != "$TASK_SKILLS_DIR" ]; then
+    for skill in $PREINSTALL_SKILLS $RETIRED_SKILLS; do
+      rm -rf "${WORKSPACE_SKILLS_DIR:?}/${skill}"
+    done
+  fi
+  for skill in $RETIRED_SKILLS; do
+    rm -rf "${TASK_SKILLS_DIR:?}/${skill}"
+  done
+  for skill in $PREINSTALL_SKILLS; do
+    stepclaw skills install "$skill" --agent task-bot --force \
+      || log "stepclaw skills install ${skill} 失败（best-effort 跳过）"
+  done
+else
+  log "stepclaw 不可用，跳过 task-bot skills 预装"
+fi
+step_done "preinstall task-bot skills (stepclaw)"
+
+# ability-cli 配置已移除：默认安装的 skill 集（lark-* / wecomcli-* / docx / xlsx / pptx / pdf /
+# single-file-html + internal-skills）完全不引用 ability-cli，只有 optional-skills
+# （stock-monitor / trending-news-digest / html-game 等，默认不安装）才依赖它。
+# 镜像侧也会同步去掉 ability-cli 二进制与相关依赖。
+
+step_start "install skills / workspace / CLI"
+# 每个 install.js 结束都会自己跑一次 `openclaw config validate`（单次约 2s，真机数百 ms）。
+# 这里的安装器只写 skills/md 与各自的 config patch，统一跳过、末尾整体校验一次。
+# config-init 不在此步骤内，它仍然保留自己的 validate。
+export OPENCLAW_INSTALL_SKIP_VALIDATE=1
+# 镜像里已 bake 且 snapshot 齐全时不再联网（原来每轮都要拉 stable manifest + releases manifest，
+# 每次约 0.3~1s）。需要与远端对齐时注入 SANDBOX_INIT_SKILLS_FETCH=1。
+if [ "${SANDBOX_INIT_SKILLS_FETCH:-0}" != "1" ] \
+   && baked_installer_ready internal-skills "${HOME:-/root}/.internal-skills" \
+   && baked_installer_ready workspace-task-skills "${TASK_SKILLS_DIR}"; then
+  log "skills 已随镜像 bake（snapshot + 目录齐全），跳过联网校验与安装"
+else
+run_local internal-skills       skills/internal       || log "internal-skills 失败（best-effort 跳过）"
+if [ "${HAS_OPENCLAW:-1}" = "1" ]; then
+  run_local openclaw-skills     ops/openclaw-skills   || log "openclaw-skills 失败（best-effort 跳过）"
+else
+  log "跳过 openclaw-skills（没有 openclaw 时该安装器只 patch openclaw.json 的 skills.entries）"
+fi
+run_local workspace-task-skills skills/workspace-task || log "workspace-task-skills 失败（best-effort 跳过）"
+fi
+if [ "${SANDBOX_INIT_WORKSPACE_MD:-0}" = "1" ]; then
+  run_local workspace-task-md   workspace-task        || log "workspace-task-md 失败（best-effort 跳过）"
+fi
+# lark-cli / wecom-cli：镜像里已 bake（全局 npm 包 + 对应 skill 目录），claim 期只做本地存在性校验。
+# 不再调 install.js —— 它每次都要打 npm registry 查版本，registry 抖动时单次可达 25s+ 且无超时兜底。
+check_baked_cli() {
+  local bin="$1" skills_prefix="$2" n
+  if command -v "$bin" >/dev/null 2>&1; then
+    n=$(ls -d "${TASK_SKILLS_DIR}"/"${skills_prefix}"* 2>/dev/null | wc -l | tr -d ' ')
+    log "$bin 本地校验通过: $(command -v "$bin")（${skills_prefix}* skill ${n} 个）"
+  else
+    log "$bin 不在 PATH，回退 install.js（联网）"
+    run_local "$bin" "$bin" || log "$bin 安装失败（best-effort 跳过）"
+  fi
+}
+check_baked_cli lark-cli  lark-
+check_baked_cli wecom-cli wecomcli-
+# image-resize-support 已移除：它只给 VM 内的 openclaw 网关配多模态图片参数
+# （agents.defaults.imageMaxDimensionPx / imageModel），而网关已不再承担图片处理；
+# sharp 本身由 base 镜像内置。原来这步每次都要 curl install.js + npm list + config validate（约 3s）。
+# workspace md（AGENTS.md / AGENTS.taskv2.md / SOUL.md / TOOLS.md / USER.md）已下掉：
+# cortex 侧改由 runtime prompt 注入，不再从 workspace 读取这些文件，claim 期不必再拉 ~3s 的 manifest。
+# 需要回滚时注入 SANDBOX_INIT_WORKSPACE_MD=1 即可恢复（两个 md 安装器都会跑）。
+if [ "${SANDBOX_INIT_WORKSPACE_MD:-0}" = "1" ]; then
+  run_local workspace-md workspace || log "workspace-md 失败（best-effort 跳过）"
+else
+  log "跳过 workspace md 安装（cortex 已改为 runtime prompt 注入）"
+fi
+unset OPENCLAW_INSTALL_SKIP_VALIDATE
+# 整体校验一次（best-effort：与原来各安装器的 best-effort 语义一致，失败只告警不中断）
+# 用 HAS_OPENCLAW 而不是 command -v：跳过 openclaw 时（镜像里还有二进制）也不该再起一次
+# `openclaw config validate`（容器实测这一句约 2s）。
+if [ "${HAS_OPENCLAW:-1}" = "1" ]; then
+  if ! openclaw config validate >/dev/null 2>&1; then
+    log "openclaw config validate 未通过（best-effort，不阻断 init）"
+  fi
+fi
+step_done "install skills / workspace / CLI"
+
+# openclaw 保留：尾段里 config-init / 安装器会重写 openclaw.json，必须重启让它重新加载。
+# plugin-adapter 随插件一起下线，不再重启。
+if [ "${HAS_OPENCLAW:-1}" = "1" ]; then
+  restart_s6_svc openclaw
+fi
+log "DONE sandbox init tail"

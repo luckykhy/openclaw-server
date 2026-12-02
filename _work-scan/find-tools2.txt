@@ -1,0 +1,10 @@
+ROOT-SCANNED D:\ (new hits: 2)
+ROOT-SCANNED C:\Users\25789 (new hits: 2)
+ROOT-SCANNED C:\Program Files (new hits: 0)
+ROOT-SCANNED C:\Program Files (x86) (new hits: 0)
+
+==== HITS (4) ====
+D:\Portable\2-tools\Tools\git\usr\bin\minidumper.exe
+D:\Portable\2-tools\venv-3d\Lib\site-packages\yaml\dumper.py
+C:\Users\25789\.codebase-cli\0.2.52\python\Lib\site-packages\yaml\dumper.py
+C:\Users\25789\.qoder-cn\bin\git\usr\bin\minidumper.exe

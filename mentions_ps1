@@ -1,0 +1,3 @@
+check-code-standards.js -=False
+check-repo-hygiene.js -=False
+check-no-emoji.js -=False

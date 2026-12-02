@@ -1,0 +1,8 @@
+blob len=267  hex(head)=0a8802128002566b
+outer field1 len=264  value starts at 3
+inner field2 len=256  value starts at 6
+signature (inner, 256 bytes) sha256=629366f06dec80b4f21ff3d83c1a2497b34352cf71fadb21af717b52269a2487
+manifest sha256=4af55b03bc664a7a7e927389f7cd62b4a898e8ca4e366e89846864fc770803c1
+trailing bytes after signature (5): 1d00010000
+verify RSA-SHA256 over manifest bytes => NOT verified
+verify RSA-SHA256 over manifest sha256 digest => NOT verified

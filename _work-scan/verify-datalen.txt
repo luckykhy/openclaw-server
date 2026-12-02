@@ -1,0 +1,6 @@
+total operations      = 9456
+sum(data_length)      = 1760114788 bytes = 1.639 GiB
+max(data_offset)      = 1760102792
+max(data_offset)+len  = 3520217580
+manifest field 4      = 1760114788
+payload.bin FILE_SIZE = 1760692228 (from payload_properties.txt)

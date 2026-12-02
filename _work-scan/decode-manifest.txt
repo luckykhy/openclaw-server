@@ -1,0 +1,117 @@
+=== TOP-LEVEL FIELDS ===
+field 3   varint  = 4096
+field 4   varint  = 1760114788
+field 5   varint  = 267
+field 12  varint  = 9
+field 14  varint  = 1794546567
+field 15  bytes   len=125  subfields=[1(w2),2(w0),3(w0),4(w2),5(w0),7(w0)]  head='.o..qti_dynamic_partitio'
+field 17  bytes   len=31  subfields=[1(w2),2(w0),3(w0),4(w0)]  head='..com.android.adbd......'
+field 17  bytes   len=37  subfields=[1(w2),2(w0),3(w0),4(w0)]  head='..com.android.adservices'
+field 17  bytes   len=29  subfields=[1(w2),2(w0)]  head='..com.android.apex.cts.s'
+field 17  bytes   len=36  subfields=[1(w2),2(w0),3(w0),4(w0)]  head='..com.android.appsearch.'
+field 17  bytes   len=30  subfields=[1(w2),2(w0),3(w0),4(w0)]  head='..com.android.art.......'
+field 17  bytes   len=22  subfields=[1(w2),2(w0)]  head='..com.android.bt......'
+field 17  bytes   len=40  subfields=[1(w2),2(w0),3(w0),4(w0)]  head='..com.android.cellbroadc'
+field 17  bytes   len=47  subfields=[1(w2),2(w0),3(w0),4(w0)]  head='. com.android.configinfr'
+field 17  bytes   len=36  subfields=[1(w2),2(w0),3(w0),4(w0)]  head='..com.android.conscrypt.'
+field 17  bytes   len=39  subfields=[1(w2),2(w0),3(w0),4(w0)]  head='..com.android.crashrecov'
+field 17  bytes   len=26  subfields=[1(w2),2(w0)]  head='..com.android.devicelock'
+field 17  bytes   len=38  subfields=[1(w2),2(w0),3(w0),4(w0)]  head='..com.android.extservice'
+field 17  bytes   len=33  subfields=[1(w2),2(w0)]  head='..com.android.healthfitn'
+field 17  bytes   len=20  subfields=[1(w2),2(w0)]  head='..com.android.i18n..'
+field 17  bytes   len=31  subfields=[1(w2),2(w0),3(w0),4(w0)]  head='..com.android.ipsec.....'
+field 17  bytes   len=32  subfields=[1(w2),2(w0),3(w0),4(w0)]  head='..com.android.media.....'
+field 17  bytes   len=40  subfields=[1(w2),2(w0),3(w0),4(w0)]  head='..com.android.media.swco'
+field 17  bytes   len=40  subfields=[1(w2),2(w0),3(w0),4(w0)]  head='..com.android.mediaprovi'
+field 17  bytes   len=41  subfields=[1(w2),2(w0),3(w0),4(w0)]  head='..com.android.neuralnetw'
+field 17  bytes   len=38  subfields=[1(w2),2(w0),3(w0),4(w0)]  head='..com.android.nfcservice'
+field 17  bytes   len=50  subfields=[1(w2),2(w0),3(w0),4(w0)]  head='.#com.android.ondevicepe'
+field 17  bytes   len=29  subfields=[1(w2),2(w0)]  head='..com.android.os.statsd.'
+field 17  bytes   len=37  subfields=[1(w2),2(w0),3(w0),4(w0)]  head='..com.android.permission'
+field 17  bytes   len=35  subfields=[1(w2),2(w0),3(w0),4(w0)]  head='..com.android.profiling.'
+field 17  bytes   len=33  subfields=[1(w2),2(w0),3(w0),4(w0)]  head='..com.android.resolv....'
+field 17  bytes   len=24  subfields=[1(w2),2(w0)]  head='..com.android.rkpd......'
+field 17  bytes   len=23  subfields=[1(w2),2(w0)]  head='..com.android.runtime..'
+field 17  bytes   len=36  subfields=[1(w2),2(w0),3(w0),4(w0)]  head='..com.android.scheduling'
+field 17  bytes   len=26  subfields=[1(w2),2(w0)]  head='..com.android.sdkext....'
+field 17  bytes   len=36  subfields=[1(w2),2(w0),3(w0),4(w0)]  head='..com.android.tethering.'
+field 17  bytes   len=26  subfields=[1(w2),2(w0)]  head='..com.android.tzdata....'
+field 17  bytes   len=37  subfields=[1(w2),2(w0),3(w0),4(w0)]  head='..com.android.uprobestat'
+field 17  bytes   len=30  subfields=[1(w2),2(w0),3(w0),4(w0)]  head='..com.android.uwb.......'
+field 17  bytes   len=20  subfields=[1(w2),2(w0)]  head='..com.android.virt..'
+field 17  bytes   len=31  subfields=[1(w2),2(w0),3(w0),4(w0)]  head='..com.android.wifi......'
+field 17  bytes   len=24  subfields=[1(w2),2(w0)]  head='..com.stepos.framework..'
+field 17  bytes   len=22  subfields=[1(w2),2(w0)]  head='..com.android.compos..'
+field 17  bytes   len=24  subfields=[1(w2),2(w0)]  head='..com.android.vndk.v31..'
+field 17  bytes   len=24  subfields=[1(w2),2(w0)]  head='..com.android.vndk.v32..'
+field 17  bytes   len=24  subfields=[1(w2),2(w0)]  head='..com.android.vndk.v33..'
+field 17  bytes   len=24  subfields=[1(w2),2(w0)]  head='..com.android.vndk.v34..'
+field 17  bytes   len=28  subfields=[1(w2),2(w0)]  head='..com.android.hardware.c'
+field 18  bytes   len=10  subfields=[6(w2)]  head='2025-12-05'
+
+=== INSTALL OPERATION TYPES PER PARTITION ===
+boot             {4: 80, 10: 2, 6: 48}
+dtbo             {10: 1, 4: 2, 6: 16}
+init_boot        {4: 3, 10: 2, 6: 3}
+odm              {10: 4, 4: 139, 6: 2, 0: 1}
+product          {10: 101, 4: 558, 8: 5, 6: 4, 0: 6}
+pvmfw            {4: 2, 10: 1, 6: 1}
+recovery         {10: 2, 4: 2, 6: 41}
+stepos_cust      {10: 1, 4: 1}
+system           {10: 729, 4: 1434, 8: 28, 0: 14, 6: 6}
+system_dlkm      {10: 86, 4: 133, 6: 1}
+system_ext       {8: 37, 4: 292, 10: 328, 6: 3, 0: 2}
+vbmeta           {10: 1}
+vbmeta_system    {10: 1}
+vendor           {8: 46, 10: 274, 4: 635, 6: 4, 0: 4, 1: 1}
+vendor_boot      {10: 1, 4: 7, 6: 41}
+vendor_dlkm      {10: 228, 4: 124, 6: 2}
+abl              {4: 2, 10: 1}
+aop              {4: 3, 6: 2, 10: 1}
+aop_config       {4: 2, 6: 1, 8: 1}
+bluetooth        {10: 1, 6: 28, 4: 17}
+cpucp            {4: 1, 10: 1}
+cpucp_dtb        {4: 1, 6: 1, 10: 1}
+dcp              {10: 1, 4: 6, 6: 8}
+devcfg           {4: 2, 10: 1}
+dsp              {10: 2, 4: 36, 6: 8, 1: 1}
+erf              {4: 2, 6: 1}
+featenabler      {4: 1, 10: 1}
+hyp              {4: 3, 6: 2, 10: 1}
+hyp_ac_config    {4: 1, 10: 1}
+imagefv          {4: 1, 8: 1}
+keymaster        {4: 4, 6: 2, 10: 1}
+modem            {10: 1, 6: 1656, 4: 1650}
+multiimgoem      {4: 1, 10: 1}
+multiimgqti      {4: 1, 8: 1}
+pdp              {4: 3, 6: 2, 10: 1}
+pdp_cdb          {4: 1, 10: 1}
+qtvm_dtbo        {4: 4, 6: 1}
+qupfw            {4: 1, 10: 1}
+secretkeeper     {4: 2, 6: 1, 10: 1}
+shrm             {4: 1, 10: 1}
+soccp            {10: 1, 6: 7, 4: 7}
+soccp_dcd        {4: 1, 8: 1}
+soccp_debug      {4: 4, 6: 3, 10: 1}
+spuservice       {4: 1, 10: 1}
+tme_config       {4: 1, 10: 1}
+tme_fw           {4: 2, 6: 1, 10: 1}
+tme_seq_patch    {4: 1, 8: 1}
+tz               {4: 16, 6: 14, 10: 1}
+tz_ac_config     {4: 1, 10: 1}
+tz_qti_config    {4: 2, 6: 1, 10: 1}
+uefi             {4: 7, 10: 1, 6: 1}
+uefisecapp       {4: 2, 6: 1, 10: 1}
+vm-bootsys       {4: 181, 6: 200}
+xbl              {4: 3, 6: 2, 10: 1}
+xbl_ac_config    {4: 1, 10: 1}
+xbl_config       {4: 1, 10: 1}
+xbl_ramdump      {4: 5, 10: 1, 6: 1}
+
+=== TOTAL OP TYPE HISTOGRAM ===
+  REPLACE      (0): 27
+  REPLACE_BZ   (1): 2
+  ?            (10): 1796
+  SOURCE_COPY  (4): 5394
+  ZERO/DISCARD (6): 2116
+  SOURCE_COPY2 (8): 121

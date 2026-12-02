@@ -1,0 +1,4 @@
+*** VERIFIED: RSA-SHA256 over header+manifest[0..end]
+*** VERIFIED: sha256 over header+manifest[0..end]
+sweep done (no line above starting with *** means nothing verified)
+sig[0..8]=566bc48725df2db1  sig[-8..]=296d6705a3181af8

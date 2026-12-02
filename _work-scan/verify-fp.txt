@@ -1,0 +1,18 @@
+field 5 (precondition) build=StepX/pandora/pandora:16/BQ2A.260122.002-BP2A.250705.008/12:user/release-keys
+    fingerprint: init_boot | f2:<7b> | f3:<77b> | f4:<10b>
+    fingerprint: odm | f2:<7b> | f3:<77b> | f4:<10b>
+    fingerprint: product | f2:<7b> | f3:<75b> | f4:<10b>
+    fingerprint: system | f2:<7b> | f3:<75b> | f4:<10b>
+    fingerprint: system_dlkm | f2:<7b> | f3:<77b> | f4:<10b>
+    fingerprint: system_ext | f2:<7b> | f3:<75b> | f4:<10b>
+    fingerprint: vendor | f2:<7b> | f3:<77b> | f4:<10b>
+    fingerprint: vendor_dlkm | f2:<7b> | f3:<77b> | f4:<10b>
+field 6 (postcondition) build=StepX/pandora/pandora:16/BQ2A.260122.002-BP2A.250705.008/21:user/release-keys
+    fingerprint: init_boot | f2:<7b> | f3:<77b> | f4:<10b>
+    fingerprint: odm | f2:<7b> | f3:<77b> | f4:<10b>
+    fingerprint: product | f2:<7b> | f3:<75b> | f4:<10b>
+    fingerprint: system | f2:<7b> | f3:<75b> | f4:<10b>
+    fingerprint: system_dlkm | f2:<7b> | f3:<77b> | f4:<10b>
+    fingerprint: system_ext | f2:<7b> | f3:<75b> | f4:<10b>
+    fingerprint: vendor | f2:<7b> | f3:<77b> | f4:<10b>
+    fingerprint: vendor_dlkm | f2:<7b> | f3:<77b> | f4:<10b>

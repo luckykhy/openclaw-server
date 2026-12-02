@@ -1,0 +1,39 @@
+ROOT-SCANNED D:\Portable  (new hits: 22)
+ROOT-SCANNED C:\Users\25789\AppData\Local\Android  (new hits: 4)
+ROOT-SCANNED C:\Users\25789\AppData\Local\Programs  (new hits: 0)
+ROOT-MISSING C:\Program Files\Android
+ROOT-MISSING C:\Program Files (x86)\Android
+ROOT-MISSING D:\Android
+ROOT-MISSING D:\Sdk
+ROOT-MISSING D:\SDK
+ROOT-MISSING D:\Tools
+ROOT-MISSING C:\Android
+ROOT-MISSING C:\Sdk
+
+==== HITS ====
+D:\Portable\2-tools\tencent-grab-pro\.venv\Scripts\python.exe
+D:\Portable\2-tools\Tools\blender-5.2.2-windows-x64\5.2\python\bin\python.exe
+D:\Portable\2-tools\Tools\opencode\mcp\deepseek-eyes\.venv\Scripts\python.exe
+D:\Portable\2-tools\venv-3d\Scripts\python.exe
+D:\Portable\2-tools\venvs\book-to-skill\Scripts\python.exe
+D:\Portable\2-tools\venvs\book-to-skill\Scripts\python3
+D:\Portable\2-tools\venvs\book-to-skill\Scripts\python3.exe
+D:\Portable\3-assets\app-data\AppDataHome\.khyos\android_sdk\build-tools\35.0.0\aapt.exe
+D:\Portable\3-assets\app-data\AppDataHome\.khyos\android_sdk\build-tools\35.0.0\aapt2.exe
+D:\Portable\3-assets\app-data\AppDataHome\.khyos\android_sdk\build-tools\36.0.0\aapt.exe
+D:\Portable\3-assets\app-data\AppDataHome\.khyos\android_sdk\build-tools\36.0.0\aapt2.exe
+D:\Portable\3-assets\岗位\offer-hunter\.venv\Scripts\python.exe
+D:\Portable\app-data\AppDataHome\.khyos\android_sdk\build-tools\35.0.0\aapt.exe
+D:\Portable\app-data\AppDataHome\.khyos\android_sdk\build-tools\35.0.0\aapt2.exe
+D:\Portable\app-data\AppDataHome\.khyos\android_sdk\build-tools\36.0.0\aapt.exe
+D:\Portable\app-data\AppDataHome\.khyos\android_sdk\build-tools\36.0.0\aapt2.exe
+D:\Portable\tencent-grab-pro\.venv\Scripts\python.exe
+D:\Portable\Tools\blender-5.2.2-windows-x64\5.2\python\bin\python.exe
+D:\Portable\Tools\opencode\mcp\deepseek-eyes\.venv\Scripts\python.exe
+D:\Portable\venvs\book-to-skill\Scripts\python.exe
+D:\Portable\venvs\book-to-skill\Scripts\python3
+D:\Portable\venvs\book-to-skill\Scripts\python3.exe
+C:\Users\25789\AppData\Local\Android\sdk\build-tools\35.0.0\aapt.exe
+C:\Users\25789\AppData\Local\Android\sdk\build-tools\35.0.0\aapt2.exe
+C:\Users\25789\AppData\Local\Android\sdk\build-tools\36.0.0\aapt.exe
+C:\Users\25789\AppData\Local\Android\sdk\build-tools\36.0.0\aapt2.exe

@@ -1,0 +1,6 @@
+manifestSize=576882 sigSize=267
+signature first 16 bytes hex: 0a8802128002566bc48725df2db13f43
+signature last 11 bytes hex : 6705a3181af81d00010000
+public key type=rsa bits=2048
+RSA-SHA256 over manifest (raw sig bytes) => not verified
+RSA-SHA256 over manifest (DER-wrapped) => not verified

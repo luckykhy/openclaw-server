@@ -1,0 +1,6 @@
+field 15: len=125 content offset=575313
+outer subfields: f1(bytes 111), f2=1, f3=0, f4(bytes 0), f5=3, f7=65536
+nested group (field 15.1):
+  name    = qti_dynamic_partitions
+  size    = 17175674880 bytes = 15.996 GiB
+  members = [odm, product, stepos_cust, system, system_dlkm, system_ext, vendor, vendor_dlkm]  (count=8)

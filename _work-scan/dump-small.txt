@@ -1,0 +1,77 @@
+##### FILE: D:/Portable/openclaw-server/_adb-update-capture/extract/care_map.pb  (929 bytes)
+  @20  "ro.odm.build.fingerprint\"MStepX/pandora/pandora:16/BQ2A.260122.002-BP2A.250705.008/21:user/release-keys"
+  @128  "product"
+  @149  "ro.product.build.fingerprint\"Kqti/qssi_64/qssi_64:16/BQ2A.260122.002-BP2A.250705.008/21:user/release-keys"
+  @258  "system"
+  @278  "ro.system.build.fingerprint\"Kqti/qssi_64/qssi_64:16/BQ2A.260122.002-BP2A.250705.008/21:user/release-keys"
+  @387  "system_dlkm"
+  @410  " ro.system_dlkm.build.fingerprint\"MStepX/pandora/pandora:16/BQ2A.260122.002-BP2A.250705.008/21:user/release-keys"
+  @527  "system_ext"
+  @551  "ro.system_ext.build.fingerprint\"Kqti/qssi_64/qssi_64:16/BQ2A.260122.002-BP2A.250705.008/21:user/release-keys"
+  @664  "vendor"
+  @684  "ro.vendor.build.fingerprint\"MStepX/pandora/pandora:16/BQ2A.260122.002-BP2A.250705.008/21:user/release-keys"
+  @795  "vendor_dlkm"
+  (total hits: 12)
+
+##### FILE: D:/Portable/openclaw-server/_adb-update-capture/extract/apex_info.pb  (1617 bytes)
+  @4  "com.android.adbd"   apex=com.android.adbd
+  @43  "com.android.adservices"   apex=com.android.adservices
+  @88  "com.android.apex.cts.shim"   apex=com.android.apex.cts.shim
+  @121  "com.android.appsearch"   apex=com.android.appsearch
+  @165  "com.android.art"   apex=com.android.art
+  @233  "com.android.cellbroadcast"   apex=com.android.cellbroadcast
+  @280  " com.android.configinfrastructure"   apex=com.android.configinfrastructure
+  @336  "com.android.conscrypt"   apex=com.android.conscrypt
+  @380  "com.android.crashrecovery"   apex=com.android.crashrecovery
+  @427  "com.android.devicelock"   apex=com.android.devicelock
+  @457  "com.android.extservices"   apex=com.android.extservices
+  @503  "com.android.healthfitness"   apex=com.android.healthfitness
+  @544  "com.android.i18n"   apex=com.android.i18n
+  @568  "com.android.ipsec"   apex=com.android.ipsec
+  @607  "com.android.media"   apex=com.android.media
+  @647  "com.android.media.swcodec"   apex=com.android.media.swcodec
+  @695  "com.android.mediaprovider"   apex=com.android.mediaprovider
+  @743  "com.android.neuralnetworks"   apex=com.android.neuralnetworks
+  @792  "com.android.nfcservices"   apex=com.android.nfcservices
+  @837  "#com.android.ondevicepersonalization"   apex=com.android.ondevicepersonalization
+  @896  "com.android.os.statsd"   apex=com.android.os.statsd
+  @933  "com.android.permission"   apex=com.android.permission
+  @978  "com.android.profiling"   apex=com.android.profiling
+  @1021  "com.android.resolv"   apex=com.android.resolv
+  @1062  "com.android.rkpd"   apex=com.android.rkpd
+  @1094  "com.android.runtime"   apex=com.android.runtime
+  @1121  "com.android.scheduling"   apex=com.android.scheduling
+  @1165  "com.android.sdkext"   apex=com.android.sdkext
+  @1199  "com.android.tethering"   apex=com.android.tethering
+  @1243  "com.android.tzdata"   apex=com.android.tzdata
+  @1277  "com.android.uprobestats"   apex=com.android.uprobestats
+  @1322  "com.android.uwb"   apex=com.android.uwb
+  @1360  "com.android.virt"   apex=com.android.virt
+  @1384  "com.android.wifi"   apex=com.android.wifi
+  @1451  "com.android.compos"   apex=com.android.compos
+  @1477  "com.android.vndk.v31"   apex=com.android.vndk.v31
+  @1505  "com.android.vndk.v32"   apex=com.android.vndk.v32
+  @1533  "com.android.vndk.v33"   apex=com.android.vndk.v33
+  @1561  "com.android.vndk.v34"   apex=com.android.vndk.v34
+  @1589  "com.android.hardware.cas"   apex=com.android.hardware.cas
+  (total hits: 40)
+
+##### FILE: D:/Portable/openclaw-server/_adb-update-capture/extract/META-INF/com/android/metadata.pb  (2484 bytes)
+  @28  "payload_metadata.bin:6185:577173,payload.bin:6185:1760692228,payload_properties.txt:1760698471:156,apex_info.pb:3545:1617,care_map.pb:5209:929,metadata:69:876,metadata.pb:1013:2484                       \""
+  @267  "payload.bin:6185:1760692228,payload_properties.txt:1760698471:156,apex_info.pb:3545:1617,care_map.pb:5209:929,metadata:69:876,metadata.pb:1013:2484                         *"
+  @538  "init_boot"
+  @758  "product"
+  @867  "system"
+  @975  "system_dlkm"
+  @1090  "system_ext"
+  @1202  "vendor"
+  @1312  "vendor_dlkm"
+  @1544  "init_boot"
+  @1764  "product"
+  @1873  "system"
+  @1981  "system_dlkm"
+  @2096  "system_ext"
+  @2208  "vendor"
+  @2318  "vendor_dlkm"
+  (total hits: 16)
+

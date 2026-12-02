@@ -1,0 +1,5 @@
+tar.exe: ;: Not found in archive
+tar.exe: node: Not found in archive
+tar.exe: -e: Not found in archive
+tar.exe: const fs=require('fs');let t;try{t=fs.readFileSync('D:/Portable/openclaw-server/_work-scan/zip-entries.txt','utf8')}catch(e){console.log('ERR '+e.message);process.exit(0)}const lines=t.split(/\r?\n/).filter(Boolean);console.log('total entries: '+lines.length);console.log(lines.slice(0,20).join('\n'));console.log('...');console.log(lines.filter(l=>!/^assets\/|^META-INF\/com\/android\/otacert/i.test(l)).slice(-25).join('\n'));: Not found in archive
+tar.exe: Error exit delayed from previous errors

@@ -1,0 +1,3 @@
+manifest partition names (protobuf field 13.1): 57
+found as standalone printable run (>=4): 7 -> [product, stepos_cust, system, system_dlkm, system_ext, vendor, vendor_dlkm]
+NOT found as standalone printable run: 50 -> [boot, dtbo, init_boot, odm, pvmfw, recovery, vbmeta, vbmeta_system, vendor_boot, abl, aop, aop_config, bluetooth, cpucp, cpucp_dtb, dcp, devcfg, dsp, erf, featenabler, hyp, hyp_ac_config, imagefv, keymaster, modem, multiimgoem, multiimgqti, pdp, pdp_cdb, qtvm_dtbo, qupfw, secretkeeper, shrm, soccp, soccp_dcd, soccp_debug, spuservice, tme_config, tme_fw, tme_seq_patch, tz, tz_ac_config, tz_qti_config, uefi, uefisecapp, vm-bootsys, xbl, xbl_ac_config, xbl_config, xbl_ramdump]
